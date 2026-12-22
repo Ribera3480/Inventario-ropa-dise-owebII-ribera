@@ -136,6 +136,10 @@ puerto 8080 y es el backend Node quien contacta a Ollama en `127.0.0.1:11434`. L
 | `OLLAMA_URL`   | `http://127.0.0.1:11434`             | URL local de Ollama, usada solo por Node. |
 | `OLLAMA_MODEL` | `qwen-coder-inventario:latest`       | Modelo preferido; si no está, se elige uno de los alternativos instalados. |
 
+![foto1](im1.jpeg)
+![foto2](im2.jpeg)
+![foto3](im3.jpeg)
+
 ## Estructura del proyecto
 
 ```text
